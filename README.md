@@ -32,3 +32,9 @@ A Python rule-based cardiac arrest risk awareness prototype that shows Low / Med
 
 - Portfolio: https://muse.ai/s/sachin-rajagopal-portfolio-xli6zxrv35ejxl/L_9VaP1z9jeaZU4GWeQCgJIGSjASHEQfy-LWL5nOhKw
 - LinkedIn: https://www.linkedin.com/in/sachin-rajagopal-6967aa458/
+## 🌐 Portfolio
+
+My portfolio with StudyQuest AI and Cardioc AI Arrest case studies, visualizations, skills and journey.
+
+https://muse.ai/s/sachin-rajagopal-portfolio-xli6zxrv35ejxl/L_9VaP1z9jeaZU4GWeQCgJIGSjASHEQfy-LWL5nOhKw
+
