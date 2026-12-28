@@ -19,22 +19,17 @@ A Python rule-based cardiac arrest risk awareness prototype that shows Low / Med
 - Repository: https://github.com/sachin-rajagopal/cardioc-ai-arrest
 
 ## Currently learning
-
 - Generative AI
 - Communication
 - Entrepreneurship
 
 ## Skills
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge) ![Generative AI](https://img.shields.io/badge/Generative%20AI-10A37F?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-FF6B35?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ## Connect
-
-- Portfolio: https://muse.ai/s/sachin-rajagopal-portfolio-xli6zxrv35ejxl/L_9VaP1z9jeaZU4GWeQCgJIGSjASHEQfy-LWL5nOhKw
+- Portfolio: https://sachin-rajagopal.github.io/sachin-rajagopal-portfolio/
 - LinkedIn: https://www.linkedin.com/in/sachin-rajagopal-6967aa458/
+
 ## 🌐 Portfolio
-
-My portfolio with StudyQuest AI and Cardioc AI Arrest case studies, visualizations, skills and journey.
-
-https://muse.ai/s/sachin-rajagopal-portfolio-xli6zxrv35ejxl/L_9VaP1z9jeaZU4GWeQCgJIGSjASHEQfy-LWL5nOhKw
-
+My portfolio with StudyQuest AI and Cardioc AI Arrest case studies, visualizations, skills and journey:
+https://sachin-rajagopal.github.io/sachin-rajagopal-portfolio/
