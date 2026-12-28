@@ -12,7 +12,7 @@ An Exam & Mastery OS for students in India, in English and Tamil. Upload a PDF t
 - Live: https://hins-studyai.ai.studio/
 - Repository: https://github.com/sachin-rajagopal/studyquest-ai
 
-### CardioC AI Arrest
+### Cardioc AI Arrest
 A Python rule-based cardiac arrest risk awareness prototype that shows Low / Medium / High risk awareness levels and 108/112 emergency advice. Awareness only — not a medical device and not a diagnosis. No accuracy is claimed.
 
 - Live: https://cardiocaipredictor.ai.studio/
