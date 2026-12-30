@@ -35,6 +35,7 @@ A placement-readiness tool for students that checks communication and skills, bu
 ## Connect
 - Portfolio: https://sachin-rajagopal.github.io/sachin-rajagopal-portfolio/
 - LinkedIn: https://www.linkedin.com/in/sachin-rajagopal-6967aa458/
+- Resume: [Resume](./Sachin-Rajagopal-Resume.pdf)
 
 ## 🌐 Portfolio
 My portfolio with StudyQuest AI and Cardioc AI Arrest case studies, visualizations, skills and journey.
