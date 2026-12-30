@@ -18,6 +18,12 @@ A Python rule-based cardiac arrest risk awareness prototype that shows Low / Med
 - Live: https://cardiocaipredictor.ai.studio/
 - Repository: https://github.com/sachin-rajagopal/cardioc-ai-arrest
 
+### PlacementQuest AI
+A placement-readiness tool for students that checks communication and skills, builds a skill roadmap, teaches daily aptitude concepts when an answer is wrong, converts resumes, rates LinkedIn/GitHub profiles, and points to free courses.
+
+- Live: https://sachin-rajagopal.github.io/placementquest-ai/
+- Repository: https://github.com/sachin-rajagopal/placementquest-ai
+
 ## Currently learning
 - Generative AI
 - Communication
@@ -31,5 +37,5 @@ A Python rule-based cardiac arrest risk awareness prototype that shows Low / Med
 - LinkedIn: https://www.linkedin.com/in/sachin-rajagopal-6967aa458/
 
 ## 🌐 Portfolio
-My portfolio with StudyQuest AI and Cardioc AI Arrest case studies, visualizations, skills and journey:
+My portfolio with StudyQuest AI and Cardioc AI Arrest case studies, visualizations, skills and journey.
 https://sachin-rajagopal.github.io/sachin-rajagopal-portfolio/
